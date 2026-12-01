@@ -11,7 +11,7 @@ function UseMemoExample() {
         }
         counter.current += 1;
 
-        return selected * 2; dw
+        return selected * 2;
     }, [selected]);
 
     return (
